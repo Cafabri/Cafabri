@@ -1,9 +1,9 @@
 <div align="center">
 
 <h1>Hi there, I'm Carlos Falcón 👋</h1>
-<h3>Data Science & Engineering · Computer Vision · Quant Research</h3>
+<h3>Data Science & Engineering · NLP & LLMs · Machine Learning</h3>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=3670A0&center=true&vCenter=true&width=520&lines=Data+Science+%26+Engineering+Student;Computer+Vision+%7C+LLMs+%7C+Quant+Research;Building+AI+at+the+edge+of+math+and+markets)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=3670A0&center=true&vCenter=true&width=560&lines=Data+Science+%26+Engineering+Student+%40+ULPGC;NLP+%7C+LLMs+%7C+Machine+Learning;Turning+complex+theory+into+intuitive+solutions)](https://git.io/typing-svg)
 
 </div>
 
@@ -11,15 +11,45 @@
 
 ## 👨‍💻 About Me
 
-- 📊 **Focus:** Building AI systems at the intersection of computer vision, large language models, and quantitative finance — from on-device neural networks to market modeling.
-- 🧠 **Interests:** Deep learning architectures, transformer internals, and applying probabilistic thinking to financial data and systematic strategies.
-- 🌱 **Currently learning:** LLM fine-tuning from the ground up, stochastic calculus, and backtesting frameworks for quantitative research.
+- 🎓 **Studying:** 4th-year BSc in Data Science & Engineering at [ULPGC](https://www.ulpgc.es) (Gran Canaria, Spain) · Erasmus+ exchange at AGH University of Krakow.
+- 💬 **Main interest:** Natural Language Processing and Large Language Models — understanding how they work under the hood and turning complex theory into intuitive, scalable solutions.
+- 🧠 **Also exploring:** Deep learning architectures, computer vision and robotics.
+- 🌱 **Currently learning:** LLM fine-tuning from the ground up.
+- 🤝 **Open to:** Collaborating on AI projects — research groups, companies or open source.
+
+---
+
+## 📄 Curriculum Vitae
+
+<a href="./CV_Carlos_Falcon_Brito_-_ES.pdf"><img src="https://img.shields.io/badge/Ver%20CV%20(ES)-PDF-9B4B30?style=for-the-badge&logo=readme&logoColor=white" alt="Ver CV"></a>
+
+<details>
+<summary><b>Quick look</b></summary>
+<br>
+
+**🎓 Education**
+- **Universidad de Las Palmas de Gran Canaria** · BSc in Data Science & Engineering *(Sep 2023 – Jul 2028)*
+- **AGH University of Krakow** · Erasmus+ exchange · Computer Science & Data Science
+
+**🔍 Areas of interest**
+- Natural Language Processing (NLP) — understanding, analysing and generating text
+- Language Models — how LLMs work under the hood
+- Deep Learning — neural network architectures
+- Computer Vision & Robotics — perception for real-world systems
+
+**💼 Career focus**
+AI Engineer · Machine Learning Engineer · NLP / LLM Engineer · Data Science
+
+**🧩 Skills**
+Software development · Data analysis · NLP & language models · Computer vision
+
+</details>
 
 ---
 
 ## 🛠️ Tech Stack
 
-#### 📊 Data Science, AI & Quant
+#### 📊 Data Science & AI
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
@@ -32,6 +62,7 @@
 ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white)
 
 #### ☁️ Software Engineering & Cloud
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Scala](https://img.shields.io/badge/scala-%23DC322F.svg?style=for-the-badge&logo=scala&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
@@ -47,7 +78,7 @@
 
 ## 🚀 Featured Projects
 
-**(Currently privated)[DualSign](https://github.com/Cafabri/dual-screen-sign-translator)** — Real-time, zero-touch, bidirectional ASL ↔ English translator that runs entirely in the browser. Custom LSTM trained on the WLASL dataset (82.3% accuracy over 10 classes), on-device inference with TF.js + MediaPipe, dual-screen architecture over WebSockets, and NLP enrichment via Groq + ElevenLabs TTS.
+**[DualSign](https://github.com/Cafabri/dual-screen-sign-translator)** *(private for now)* — Real-time, zero-touch, bidirectional ASL ↔ English translator that runs entirely in the browser. Custom LSTM trained on the WLASL dataset (82.3% accuracy over 10 classes), on-device inference with TF.js + MediaPipe, dual-screen architecture over WebSockets, and NLP enrichment via Groq + ElevenLabs TTS.
 
 **[StockSeer](https://github.com/C-D-Innovate/StockSeer)** — Stock prediction platform combining real-time market data with news sentiment analysis to support investment decisions. Stacking ensemble model (RandomForest + SVR + ElasticNet), Java Clean Architecture backend with ActiveMQ, and interactive Streamlit dashboard.
 
@@ -59,6 +90,5 @@ Feel free to reach out for collaborations or networking!
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/CarlosFalconBrito)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:carlosbch021@gmail.com)
-
 
 [![Profile Views](https://komarev.com/ghpvc/?username=Cafabri&style=for-the-badge&color=0e75b6)](https://github.com/Cafabri)
