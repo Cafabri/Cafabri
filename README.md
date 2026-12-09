@@ -21,7 +21,8 @@
 
 ## 📄 Curriculum Vitae
 
-<a href="./CV_Carlos_Falcon_Brito_-_ES.pdf"><img src="https://img.shields.io/badge/Ver%20CV%20(ES)-PDF-9B4B30?style=for-the-badge&logo=readme&logoColor=white" alt="Ver CV"></a>
+<a href="https://cafabri.github.io"><img src="https://img.shields.io/badge/Web%20CV-cafabri.github.io-9B4B30?style=for-the-badge&logo=githubpages&logoColor=white" alt="Web CV"></a>
+<a href="./CV_Carlos_Falcon_Brito_-_ES.pdf"><img src="https://img.shields.io/badge/CV%20(ES)-PDF-70311F?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV en PDF"></a>
 
 <details>
 <summary><b>Quick look</b></summary>
@@ -88,6 +89,7 @@ Software development · Data analysis · NLP & language models · Computer visio
 
 Feel free to reach out for collaborations or networking!
 
+[![Web CV](https://img.shields.io/badge/Web%20CV-9B4B30?style=for-the-badge&logo=githubpages&logoColor=white)](https://cafabri.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/CarlosFalconBrito)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:carlosbch021@gmail.com)
 
